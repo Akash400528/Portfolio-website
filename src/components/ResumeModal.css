@@ -1,0 +1,226 @@
+.resume-modal-container {
+  max-width: 840px;
+  width: 95%;
+  max-height: 92vh;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #0b1120;
+}
+
+.resume-control-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: #070b14;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.resume-doc-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+}
+
+.resume-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Resume Document Sheet */
+.resume-sheet {
+  padding: 36px 44px;
+  background: #0d1527;
+  overflow-y: auto;
+  color: #e2e8f0;
+  font-family: var(--font-main);
+  line-height: 1.55;
+  font-size: 0.9rem;
+}
+
+.resume-sheet-header {
+  border-bottom: 2px solid rgba(56, 189, 248, 0.4);
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+}
+
+.resume-header-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  text-align: left;
+}
+
+.resume-headshot-photo {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  border: 2px solid var(--accent-cyan);
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.25);
+  flex-shrink: 0;
+  background: #0f172a;
+}
+
+.resume-header-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-candidate-name {
+  font-size: 2rem;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.resume-sub-title {
+  font-size: 0.95rem;
+  color: var(--accent-cyan);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.resume-contact-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.resume-contact-line a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.resume-sec {
+  margin-bottom: 18px;
+}
+
+.resume-sec-head {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--accent-purple);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 4px;
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.resume-sec-body {
+  color: #cbd5e1;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.resume-entry {
+  margin-bottom: 10px;
+}
+
+.resume-entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.entry-title {
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 0.92rem;
+}
+
+.entry-dates {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+}
+
+.entry-sub {
+  font-size: 0.85rem;
+  color: var(--accent-cyan);
+  margin-bottom: 6px;
+}
+
+.entry-desc {
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.resume-bullets {
+  list-style-type: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.86rem;
+  color: #cbd5e1;
+}
+
+.resume-skills-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.86rem;
+}
+
+.resume-skills-block strong {
+  color: #ffffff;
+}
+
+/* Print styling */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .resume-sheet, .resume-sheet * {
+    visibility: visible;
+  }
+  .resume-sheet {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 20px;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .resume-candidate-name {
+    color: #111827 !important;
+  }
+  .resume-sec-head {
+    color: #1e3a8a !important;
+    border-bottom-color: #cbd5e1 !important;
+  }
+  .entry-title {
+    color: #000000 !important;
+  }
+  .resume-contact-line a {
+    color: #1d4ed8 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .resume-sheet {
+    padding: 20px 16px;
+  }
+  .resume-candidate-name {
+    font-size: 1.6rem;
+  }
+}
